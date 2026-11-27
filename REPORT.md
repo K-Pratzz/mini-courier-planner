@@ -1,7 +1,9 @@
 ---
 title: "Mini-Courier Planner — Capstone Report"
 subtitle: "Design & Analysis of Algorithms (ETCCDA302), K.R. Mangalam University"
-author: "Kumari Pratibha"
+author:
+  - "Submitted by: Kumari Pratibha · B.Tech CSE (Core), Section A · Roll No. 2501010123"
+  - "Faculty: Dr. Ankita Gupta"
 ---
 
 # Phase 1 — Problem Design and Planning
